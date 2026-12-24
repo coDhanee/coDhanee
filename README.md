@@ -1,6 +1,10 @@
 # I'm Ahmad Dhani Fahrezi as Dhane!
 
+<div align="center">
+  
+<img src="Saya.png" alt="Animated GIF" width="920" />
 
+</div>
 
 ---
 
