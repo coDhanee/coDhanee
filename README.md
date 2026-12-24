@@ -1,12 +1,6 @@
 # I'm Ahmad Dhani Fahrezi as Dhane!
 
-<div align="center">
 
-### `Fullstack Developer`
-
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3V5ZXZvN3A5aDhuaHo5am9nN2p4ZTI5eHo0bXZuNWk2d2c1MW51ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Kc6ZNJams98JR19ai2/giphy.gif" alt="Animated GIF" width="320" />
-
-</div>
 
 ---
 
@@ -14,10 +8,20 @@
 
 My name is Ahmad Dhane and I'm a Beginner Programmer, from Smkn 4 Bojonegoro
 
-* - Creating Big project
-* - I'm currently learning Web Development
-* - Goals: Maxstack Developers
-* - Fun fact: I have defeated my laziness.
+*  Creating Big project
+*  I'm currently learning Web Development
+*  Goals: Maxstack Developers
+*  Fun fact: I have defeated my laziness.
+
+---
+
+<div align="center">
+
+### `Fullstack Developer`
+
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3V5ZXZvN3A5aDhuaHo5am9nN2p4ZTI5eHo0bXZuNWk2d2c1MW51ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Kc6ZNJams98JR19ai2/giphy.gif" alt="Animated GIF" width="320" />
+
+</div>
 
 ---
 
