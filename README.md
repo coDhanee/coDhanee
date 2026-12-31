@@ -1,5 +1,5 @@
 # I'm Ahmad Dhani Fahrezi as Dhane!
-![Banner](Saya.png)
+![Banner](saya.png)
 
 ---
 
