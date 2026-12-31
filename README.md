@@ -5,12 +5,12 @@
 
 ## About me
 
-My name is Ahmad Dhane and I'm a Beginner Programmer, from Smkn 4 Bojonegoro
+My name is Ahmad Dhane and I'm a Beginner Programmer, from SMKN 4 Bojonegoro
 
-*  Creating Big project
-*  I'm currently learning Web Development
-*  Goals: Maxstack Developers
-*  Fun fact: I have defeated my laziness.
+- Creating Big project
+- I'm currently learning Web Development
+- Goals: Maxstack Developers
+- Fun fact: I have defeated my laziness.
 
 ---
 
@@ -95,5 +95,9 @@ My name is Ahmad Dhane and I'm a Beginner Programmer, from Smkn 4 Bojonegoro
 ![Profile Views](https://komarev.com/ghpvc/?username=coDhane&color=8A2BE2&style=flat-square)
 
 🖂 *"Code is like humor. When you have to explain it, it's bad."* - Cory House
+
+<br />
+
+![Banner](footer.png)
 
 </div>
