@@ -94,10 +94,10 @@ My name is Ahmad Dhane and I'm a Beginner Programmer, from SMKN 4 Bojonegoro
 
 ![Profile Views](https://komarev.com/ghpvc/?username=coDhane&color=8A2BE2&style=flat-square)
 
-🖂 *"Code is like humor. When you have to explain it, it's bad."* - Cory House
+*"Code is like humor. When you have to explain it, it's bad."* - Cory House
 
 <br />
 
-![Banner](footer.png)
+<img src="footer.gif" alt="Footer GIF" width="1050" />
 
 </div>
