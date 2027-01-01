@@ -5,7 +5,7 @@
 
 ## About me
 
-My name is Ahmad Dhane and I'm a Beginner Programmer, from SMKN 4 Bojonegoro
+My name is Ahmad Dhane and I'm a Fullstack developer, from SMKN 4 Bojonegoro
 
 - Creating Big project
 - I'm currently learning Web Development
